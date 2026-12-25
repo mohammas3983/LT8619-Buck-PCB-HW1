@@ -1,0 +1,16 @@
+PinList size is 13
+Found 13 pins, 0 pins overlapped
+
+4	U1-5	Found,growthperc=0,findBufferLength=70,preferential=1, layerId=1, stackId=1, position= (0.087672,0.033589,0.00033782), inputPosition= (0.087672,0.033589,0.0003556), area= 5.9815e-07
+6	U1-1	Found,growthperc=0,findBufferLength=90,preferential=1, layerId=1, stackId=1, position= (0.085302,0.033589,0.00033782), inputPosition= (0.085302,0.033589,0.0003556), area= 7.46528e-07
+5	U1-2	Found,growthperc=0,findBufferLength=62,preferential=1, layerId=1, stackId=1, position= (0.085302,0.032639,0.00033782), inputPosition= (0.085302,0.032639,0.0003556), area= 8.18798e-07
+7	U1-3	Found,growthperc=0,findBufferLength=74,preferential=1, layerId=1, stackId=1, position= (0.085302,0.031689,0.00033782), inputPosition= (0.085302,0.031689,0.0003556), area= 5.60263e-07
+12	P3-2	Found,growthperc=0,findBufferLength=118,preferential=1, layerId=1, stackId=1, position= (0.093225,0.033575,0.00033782), inputPosition= (0.093225,0.033575,0.0003556), area= 1.47047e-06
+13	P3-1	Found,growthperc=0,findBufferLength=74,preferential=1, layerId=1, stackId=1, position= (0.093225,0.028495,0.00033782), inputPosition= (0.093225,0.028495,0.0003556), area= 3.74097e-06
+9	P2-2	Found,growthperc=0,findBufferLength=52,preferential=1, layerId=1, stackId=1, position= (0.036195,0.029718,0.00033782), inputPosition= (0.036195,0.029718,0.0003556), area= 3.74078e-06
+8	P2-1	Found,growthperc=0,findBufferLength=108,preferential=1, layerId=1, stackId=1, position= (0.036195,0.034798,0.00033782), inputPosition= (0.036195,0.034798,0.0003556), area= 1.46973e-06
+11	L1-2	Found,growthperc=0,findBufferLength=222,preferential=1, layerId=1, stackId=1, position= (0.042291,0.042881,0.00033782), inputPosition= (0.042291,0.042881,0.0003556), area= 3.40325e-06
+10	L1-1	Found,growthperc=0,findBufferLength=224,preferential=1, layerId=1, stackId=1, position= (0.042291,0.038481,0.00033782), inputPosition= (0.042291,0.038481,0.0003556), area= 3.08098e-06
+2	IC1-11	Found,growthperc=0,findBufferLength=60,preferential=1, layerId=1, stackId=1, position= (0.0638,0.0423,0.00033782), inputPosition= (0.0638,0.0423,0.0003556), area= 4.10598e-07
+3	IC1-5	Found,growthperc=0,findBufferLength=60,preferential=1, layerId=1, stackId=1, position= (0.062365,0.0413,0.00033782), inputPosition= (0.062365,0.0413,0.0003556), area= 2.13084e-07
+1	IC1-7	Found,growthperc=0,findBufferLength=57,preferential=1, layerId=1, stackId=1, position= (0.065235,0.0418,0.00033782), inputPosition= (0.065235,0.0418,0.0003556), area= 1.20399e-07
